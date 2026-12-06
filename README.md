@@ -41,14 +41,14 @@ This lab will be used to practice real-world endpoint administration tasks and d
 
 ### Phase 1 – Environment Setup
 
-- [ ] Create Microsoft 365 / Intune trial tenant
-- [ ] Create dedicated Intune administrator account
-- [ ] Create standard test user account
-- [ ] Create IT administrator security group
-- [ ] Create Intune user security group
-- [ ] Configure user licensing
-- [ ] Create Windows 11 virtual machine
-- [ ] Prepare the environment for Intune enrollment
+- [X] Create Microsoft 365 / Intune trial tenant
+- [X] Create dedicated Intune administrator account
+- [X] Create standard test user account
+- [X] Create IT administrator security group
+- [X] Create Intune user security group
+- [X] Configure user licensing
+- [X] Create Windows 11 virtual machine
+- [X] Prepare the environment for Intune enrollment
 
 ### Phase 2 – Device Enrollment
 
