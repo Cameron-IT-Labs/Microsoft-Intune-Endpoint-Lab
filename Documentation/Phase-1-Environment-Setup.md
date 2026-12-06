@@ -11,12 +11,12 @@ A dedicated Microsoft 365 trial tenant was created to simulate a small business 
 | Component | Configuration |
 |---|---|
 | Organization | CamTechLabs |
-| Tenant Domain | Redacted in public documentation |
+| Tenant Domain | Redacted |
 | Identity Provider | Microsoft Entra ID |
 | Device Management | Microsoft Intune |
 | Virtualization Platform | Oracle VirtualBox |
 | Client Device | INTUNE-CLIENT01 |
-| Operating System | Record the actual installed edition and version |
+| Operating System | Windows 11 Enterprise edition |
 
 ## 3. Administrative Account
 
