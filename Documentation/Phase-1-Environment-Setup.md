@@ -58,16 +58,16 @@ The Microsoft Intune trial subscription was configured for the lab.
 The test user requires an appropriate Intune license for enrollment and management.
 
 **Licensing checks:**
-- [ ] Set user Usage Location to United States
-- [ ] Assign the appropriate Intune license
-- [ ] Verify license assignment succeeded
-- [ ] Verify required Entra ID licensing for automatic enrollment
+- [X] Set user Usage Location to United States
+- [X] Assign the appropriate Intune license
+- [X] Verify license assignment succeeded
+- [X] Verify required Entra ID licensing for automatic enrollment
 
 ## 7. Windows Virtual Machine
 
-A Windows virtual machine is being prepared using Oracle VirtualBox.
+Created Windows 11 virtual machine using Oracle VirtualBox.
 
-**Planned configuration:**
+**configuration:**
 
 | Setting | Value |
 |---|---|
@@ -101,14 +101,14 @@ Record the actual installed Windows edition and version after installation.
 
 ## 9. Phase 1 Completion Checklist
 
-- [ ] Intune trial tenant accessible
-- [ ] Dedicated Intune administrator created
-- [ ] Standard test user created
-- [ ] Security groups created
-- [ ] Group memberships configured
-- [ ] Test user Usage Location configured
-- [ ] Test user license successfully assigned
-- [ ] Windows virtual machine installed and verified
+- [X] Intune trial tenant accessible
+- [X] Dedicated Intune administrator created
+- [X] Standard test user created
+- [X] Security groups created
+- [X] Group memberships configured
+- [X] Test user Usage Location configured
+- [X] Test user license successfully assigned
+- [X] Windows virtual machine installed and verified
 
 ## 10. Outcome
 
@@ -119,5 +119,3 @@ The next phase will focus on joining the Windows client to Microsoft Entra ID an
 ## 11. Evidence
 
 Screenshots documenting the tenant, accounts, security groups, licensing, and Windows virtual machine configuration will be stored in the `Screenshots` directory.
-
-All screenshots must be reviewed and redacted before being published publicly.
