@@ -10,7 +10,7 @@ A dedicated Microsoft 365 trial tenant was created to simulate a small business 
 
 | Component | Configuration |
 |---|---|
-| Organization | CamTechLabs |
+| Organization | Cam's Homelab |
 | Tenant Domain | Redacted |
 | Identity Provider | Microsoft Entra ID |
 | Device Management | Microsoft Intune |
