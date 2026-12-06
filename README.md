@@ -92,7 +92,3 @@ Detailed implementation notes, configurations, and screenshots will be maintaine
 - Oracle VirtualBox
 - PSADT
 - GitHub
-
-## Disclaimer
-
-This is a personal learning and demonstration environment. It is not connected to or configured using any employer production environment. No real employee data, credentials, or confidential information are included.
