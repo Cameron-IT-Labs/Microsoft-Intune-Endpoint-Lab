@@ -52,10 +52,10 @@ This lab will be used to practice real-world endpoint administration tasks and d
 
 ### Phase 2 – Device Enrollment
 
-- [ ] Configure automatic MDM enrollment
-- [ ] Join Windows device to Microsoft Entra ID
-- [ ] Enroll device into Microsoft Intune
-- [ ] Verify device enrollment and management status
+- [X] Configure automatic MDM enrollment
+- [X] Join Windows device to Microsoft Entra ID
+- [X] Enroll device into Microsoft Intune
+- [X] Verify device enrollment and management status
 
 ### Phase 3 – Configuration and Compliance
 
