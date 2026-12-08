@@ -1,0 +1,77 @@
+# Phase 2 – Windows Device Enrollment
+
+## 1. Overview
+
+The purpose of Phase 2 was to join a Windows 11 endpoint to Microsoft Entra ID and enroll the device into Microsoft Intune for centralized endpoint management.
+
+## 2. Device Information
+
+| Property | Configuration |
+|---|---|
+| Device Name | INTUNE-CLIENT01 |
+| Operating System | Windows 11 Enterprise Evaluation |
+| Identity Provider | Microsoft Entra ID |
+| Device Management | Microsoft Intune |
+| Enrollment Method | Automatic MDM Enrollment |
+| Join Type | Microsoft Entra Joined |
+
+## 3. Automatic MDM Enrollment
+
+Configured automatic MDM enrollment through the Microsoft Intune admin center.
+
+**Configuration:**
+- MDM user scope: Some
+- Target group: GRP-Intune-Users
+- WIP user scope: None
+- MDM enrollment: Enabled for targeted users
+
+## 4. Microsoft Entra ID Join
+
+The Windows 11 virtual machine was joined to the CamTechLabs Microsoft Entra ID tenant using a standard test user account.
+
+**Verification:**
+
+Executed the following command in PowerShell:
+
+```powershell
+dsregcmd /status
+```
+
+Expected device state:
+
+```text
+AzureAdJoined : YES
+DomainJoined  : NO
+```
+
+## 5. Microsoft Intune Enrollment
+
+After joining Microsoft Entra ID, the Windows device automatically enrolled into Microsoft Intune.
+
+**Verification:**
+- Device appeared in Intune under All devices.
+- Device name: INTUNE-CLIENT01
+- Management platform: Microsoft Intune
+- Device successfully reported as managed.
+
+## 6. Device Synchronization
+
+Performed a manual synchronization from Windows Settings under:
+
+Settings → Accounts → Access work or school → Connected account → Info → Sync
+
+## 7. Outcome
+
+Successfully joined a Windows 11 Enterprise Evaluation virtual machine to Microsoft Entra ID and enrolled it into Microsoft Intune.
+
+The endpoint is now available for centralized management and future configuration, compliance, application deployment, and endpoint security testing.
+
+## 8. Evidence
+
+Screenshots to include:
+- Microsoft Entra ID joined device status
+- `dsregcmd /status` output
+- INTUNE-CLIENT01 listed in Intune All devices
+- Intune device overview showing Microsoft Intune management
+
+Sensitive tenant information and account details must be redacted before publishing.
