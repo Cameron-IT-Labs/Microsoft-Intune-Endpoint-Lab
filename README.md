@@ -15,7 +15,7 @@ This lab will be used to practice real-world endpoint administration tasks and d
 | Organization | CamTechLabs |
 | Identity Provider | Microsoft Entra ID |
 | Endpoint Management | Microsoft Intune |
-| Client Operating System | Windows 11 Enterprise (planned) |
+| Client Operating System | Windows 11 Enterprise |
 | Virtualization | Oracle VirtualBox |
 | Scripting | PowerShell |
 | Application Deployment | Microsoft Intune Win32 Apps / PSADT |
