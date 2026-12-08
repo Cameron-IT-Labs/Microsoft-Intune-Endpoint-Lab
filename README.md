@@ -21,8 +21,6 @@ This lab will be used to practice real-world endpoint administration tasks and d
 | Application Deployment | Microsoft Intune Win32 Apps / PSADT |
 | Documentation | GitHub |
 
-*Tenant identifiers, account details, and credentials are intentionally excluded from public documentation.*
-
 ## Project Objectives
 
 - Configure a Microsoft Intune lab tenant.
@@ -91,4 +89,3 @@ Detailed implementation notes, configurations, and screenshots will be maintaine
 - PowerShell
 - Oracle VirtualBox
 - PSADT
-- GitHub
