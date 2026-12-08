@@ -60,6 +60,18 @@ Performed a manual synchronization from Windows Settings under:
 
 Settings → Accounts → Access work or school → Connected account → Info → Sync
 
+## 9. Phase 2 Completion Checklist
+
+The following checklist summarizes the tasks completed during the device enrollment phase.
+
+- [x] Configure automatic MDM enrollment in Microsoft Intune.
+- [x] Configure the MDM user scope for the designated Intune user group.
+- [x] Join `INTUNE-CLIENT01` to Microsoft Entra ID.
+- [x] Verify the device join status using `dsregcmd /status`.
+- [x] Confirm that `INTUNE-CLIENT01` appears in the Microsoft Intune admin center.
+- [x] Verify that Microsoft Intune is managing the enrolled device.
+- [X] Perform a manual device synchronization.
+
 ## 7. Outcome
 
 Successfully joined a Windows 11 Enterprise Evaluation virtual machine to Microsoft Entra ID and enrolled it into Microsoft Intune.
@@ -68,10 +80,4 @@ The endpoint is now available for centralized management and future configuratio
 
 ## 8. Evidence
 
-Screenshots to include:
-- Microsoft Entra ID joined device status
-- `dsregcmd /status` output
-- INTUNE-CLIENT01 listed in Intune All devices
-- Intune device overview showing Microsoft Intune management
-
-Sensitive tenant information and account details must be redacted before publishing.
+Screenshots documenting the Intune enrollment setup, device join status using PowerShell, and device management status in Intune will be stored in the `Screenshots` directory.
