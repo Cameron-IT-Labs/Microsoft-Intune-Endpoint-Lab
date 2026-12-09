@@ -9,7 +9,7 @@ The purpose of Phase 2 was to join a Windows 11 endpoint to Microsoft Entra ID a
 | Property | Configuration |
 |---|---|
 | Device Name | INTUNE-CLIENT01 |
-| Operating System | Windows 11 Enterprise Evaluation |
+| Operating System | Windows 11 Enterprise |
 | Identity Provider | Microsoft Entra ID |
 | Device Management | Microsoft Intune |
 | Enrollment Method | Automatic MDM Enrollment |
