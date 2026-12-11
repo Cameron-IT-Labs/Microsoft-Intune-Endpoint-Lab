@@ -263,4 +263,4 @@ This phase provided hands-on experience with Microsoft Intune configuration prof
 
 ## 10. Evidence
 
-Screenshots documenting the Windows Defender Firewall configuration, Intune compliance policy settings, BitLocker protection status, PowerShell security verification, and overall device compliance results will be stored in the 'Screenshots' directory.
+Screenshots documenting the Windows Defender Firewall configuration, Intune compliance policy settings, BitLocker protection status, PowerShell security verification, and overall device compliance results will be stored in the `Screenshots` directory.
