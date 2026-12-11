@@ -229,13 +229,9 @@ The individual compliance setting report confirmed that all configured requireme
 
 This demonstrated successful integration between Microsoft Intune, Microsoft Entra ID, and the Windows 11 endpoint.
 
-## 8. Evidence
-
-Screenshots documenting the Windows Defender Firewall configuration, Intune compliance policy settings, BitLocker protection status, PowerShell security verification, and overall device compliance results will be stored in the Screenshots/Phase-3-Configuration-Profiles directory.
 
 
-
-## 9. Phase 3 Completion Checklist
+## 8. Phase 3 Completion Checklist
 
 - [x] Create GRP-Windows-Devices security group.
 - [x] Add INTUNE-CLIENT01 to the device group.
@@ -252,10 +248,8 @@ Screenshots documenting the Windows Defender Firewall configuration, Intune comp
 - [x] Verify Secure Boot status.
 - [x] Confirm overall device compliance.
 - [x] Confirm individual compliance setting results.
-- [ ] Capture and upload Phase 3 screenshots.
-- [ ] Commit completed Phase 3 documentation to GitHub.
 
-## 10. Outcome
+## 9. Outcome
 
 Successfully implemented and verified Windows endpoint security configuration and compliance using Microsoft Intune.
 
@@ -266,3 +260,7 @@ PowerShell was used to independently verify local security settings, while Micro
 The endpoint successfully achieved an overall **Compliant** status, with all configured individual compliance settings reporting Compliant.
 
 This phase provided hands-on experience with Microsoft Intune configuration profiles, endpoint security, BitLocker, PowerShell verification, and device compliance management.
+
+## 10. Evidence
+
+Screenshots documenting the Windows Defender Firewall configuration, Intune compliance policy settings, BitLocker protection status, PowerShell security verification, and overall device compliance results will be stored in the Screenshots/Phase-3-Configuration-Profiles directory.
