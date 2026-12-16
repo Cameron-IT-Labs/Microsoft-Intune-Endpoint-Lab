@@ -80,7 +80,6 @@ Created Windows 11 virtual machine using Oracle VirtualBox.
 | Firmware | EFI |
 | TPM | 2.0 |
 
-Record the actual installed Windows edition and version after installation.
 
 ## 8. Challenges and Troubleshooting
 
@@ -97,7 +96,6 @@ Record the actual installed Windows edition and version after installation.
 4. Set Usage Location to United States.
 5. Retried the license assignment.
 
-**Status:** Record whether the license assignment succeeded.
 
 ## 9. Phase 1 Completion Checklist
 
