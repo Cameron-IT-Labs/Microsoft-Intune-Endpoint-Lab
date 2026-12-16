@@ -60,7 +60,7 @@ This lab will be used to practice real-world endpoint administration tasks and d
 - [X] Create Windows configuration profiles
 - [X] Configure device compliance policies
 - [X] Test policy deployment
-- [X] Troubleshoot policy conflicts and failures
+- [X] Confirm successful detection and compliance
 
 ### Phase 4 – Application Deployment
 
