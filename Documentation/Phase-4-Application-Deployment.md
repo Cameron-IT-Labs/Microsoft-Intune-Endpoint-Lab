@@ -208,13 +208,11 @@ All three deployment exercises were successfully completed and verified through 
 
 ## 7. Outcome
 Successfully implemented and tested three application deployment scenarios using Microsoft Intune: a traditional MSI deployment, an EXE deployment, and a PSAppDeployToolkit (PSADT) v4 deployment.
+
 All three applications were successfully deployed to the Windows 11 virtual machine INTUNE-CLIENT01 and verified through Intune deployment reporting and local PowerShell checks.
+
 This phase provided hands-on experience with enterprise application packaging, silent installations, detection methods, deployment assignments, PowerShell-based application management, and troubleshooting installation logs.
 
 
 ## 8. Evidence
 Screenshots documenting application configuration, packaging, detection rules, assignments, deployment status, and local verification will be stored in `Screenshots`.
-
-
-
-
