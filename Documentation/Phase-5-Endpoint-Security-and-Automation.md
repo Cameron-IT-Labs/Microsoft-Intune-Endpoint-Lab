@@ -6,15 +6,6 @@ Phase 5 focuses on strengthening Windows endpoint security through Microsoft Int
 
 This phase demonstrates practical endpoint security management, policy deployment, PowerShell scripting, and security verification.
 
-## Objectives
-
-- Configure Microsoft Defender Antivirus through Microsoft Intune.
-- Deploy Attack Surface Reduction rules to managed Windows devices.
-- Verify endpoint security configurations using PowerShell.
-- Develop PowerShell scripts to automate endpoint inventory and security reporting.
-- Generate CSV reports containing device information, installed applications, and endpoint security status.
-
----
 
 ## Part 1 – Microsoft Defender Antivirus
 
