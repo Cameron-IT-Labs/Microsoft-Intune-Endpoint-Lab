@@ -189,7 +189,7 @@ All three deployment exercises were successfully completed and verified through 
 - PowerShell application deployment
 - Application installation verification and log troubleshooting
 
-## 6. Evidence and Screenshots
+## 6. Evidence
 
 Screenshots documenting application configuration, packaging, detection rules, assignments, deployment status, and local verification will be stored in:
 
@@ -209,7 +209,8 @@ Screenshots documenting application configuration, packaging, detection rules, a
 - [x] Test the PSADT deployment locally.
 - [x] Package and deploy the PSADT application through Intune.
 - [x] Verify PSADT deployment success.
-- [ ] Organize and upload Phase 4 screenshots to GitHub.
-- [ ] Commit Phase 4 documentation and screenshots to the repository.
 
-**Phase Status: Technical deployment activities completed. Documentation and evidence upload pending.**
+## 6. Outcome
+
+
+
