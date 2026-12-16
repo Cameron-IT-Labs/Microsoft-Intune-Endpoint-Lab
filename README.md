@@ -64,10 +64,10 @@ This lab will be used to practice real-world endpoint administration tasks and d
 
 ### Phase 4 – Application Deployment
 
-- [ ] Package applications as Win32 apps
-- [ ] Deploy applications through Intune
-- [ ] Configure detection and requirement rules
-- [ ] Test application installation and reporting
+- [X] Package applications as Win32 apps
+- [X] Deploy applications through Intune
+- [X] Configure detection and requirement rules
+- [X] Test application installation and reporting
 
 ### Phase 5 – Endpoint Security and Automation
 
