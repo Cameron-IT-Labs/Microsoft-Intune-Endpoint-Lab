@@ -220,4 +220,13 @@ Verification confirmed:
 - [x] Created Get-EndpointSecurityStatus.ps1.
 - [x] Successfully executed all three PowerShell scripts and verified CSV generated.
 
+## 6. Outcome
+
+Successfully implemented Microsoft Defender Antivirus and Attack Surface Reduction policies through Microsoft Intune to strengthen Windows endpoint security. Verified policy configurations locally using PowerShell and confirmed successful ASR deployment.
+
+Developed three PowerShell automation scripts to collect hardware inventory, installed application information, and endpoint security status. Each script executed successfully and generated a corresponding CSV report.
+
+This phase demonstrates practical experience with Microsoft Intune endpoint security management, Microsoft Defender configuration, Attack Surface Reduction, PowerShell automation, and Windows endpoint administration.
+
+## 7. Evidence
 
