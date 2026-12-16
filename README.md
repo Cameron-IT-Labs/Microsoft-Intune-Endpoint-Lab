@@ -76,9 +76,20 @@ This lab will be used to practice real-world endpoint administration tasks and d
 - [X] Develop PowerShell scripts for device inventory and application reporting
 - [X] Automate endpoint security status collection and CSV reporting
 
-## Documentation
+## Project Results
 
-Detailed implementation notes, configurations, and screenshots will be maintained in the `Documentation` and `Screenshots` folders.
+Successfully completed an end-to-end Microsoft Intune and Microsoft Entra ID endpoint management lab.
+
+Key accomplishments:
+
+- Enrolled and managed a Windows 11 Enterprise endpoint through Microsoft Intune.
+- Configured Windows Defender Firewall profiles and verified deployment.
+- Implemented device compliance policies covering BitLocker, TPM, Secure Boot, Firewall, and Microsoft Defender.
+- Packaged and deployed applications using MSI, EXE, and PSAppDeployToolkit (PSADT).
+- Configured Microsoft Defender Antivirus security policies.
+- Implemented four Attack Surface Reduction (ASR) rules in Audit mode.
+- Developed PowerShell automation scripts for device inventory, installed application reporting, and endpoint security assessments.
+- Generated CSV reports to demonstrate automated endpoint data collection and reporting.
 
 ## Technologies Used
 
