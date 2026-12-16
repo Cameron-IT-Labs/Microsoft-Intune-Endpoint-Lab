@@ -213,7 +213,7 @@ This phase provided hands-on experience with enterprise application packaging, s
 
 
 ## 8. Evidence
-Screenshots documenting application configuration, packaging, detection rules, assignments, deployment status, and local verification will be stored in:
+Screenshots documenting application configuration, packaging, detection rules, assignments, deployment status, and local verification will be stored in `Screenshots`.
 
 
 
