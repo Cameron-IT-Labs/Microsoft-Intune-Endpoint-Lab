@@ -95,7 +95,7 @@ Created an Attack Surface Reduction policy in Microsoft Intune to help reduce co
 | Setting | Configuration |
 |---|---|
 | Policy Name | `SEC-WIN-Attack-Surface-Reduction` |
-| Platform | Windows 10, Windows 11, and Windows Server |
+| Platform | Windows 11 and Windows Server |
 | Profile | Attack Surface Reduction Rules |
 | Assignment | `GRP-Windows-Devices` |
 
