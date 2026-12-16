@@ -26,7 +26,7 @@ The implementation included:
 | Configuration Profile | CFG-WIN-Defender-Firewall |
 | Compliance Policy | COMP-WIN-Endpoint-Security |
 
-### Target Device Group
+### Target Device Group:
 
 Created an assigned Microsoft Entra security group:
 
@@ -38,7 +38,7 @@ This group was used to target both the firewall configuration profile and the de
 
 ## 3. Windows Defender Firewall Configuration
 
-### Configuration Profile
+### Configuration Profile:
 
 Created a Windows configuration profile using the Intune Settings Catalog.
 
@@ -49,7 +49,7 @@ Created a Windows configuration profile using the Intune Settings Catalog.
 | Profile Type | Settings Catalog |
 | Assignment | GRP-Windows-Devices |
 
-### Configured Settings
+### Configured Settings:
 
 Enabled all three Microsoft Defender Firewall profiles:
 
@@ -59,7 +59,7 @@ Enabled all three Microsoft Defender Firewall profiles:
 
 The configuration profile was assigned to `GRP-Windows-Devices`.
 
-### Deployment Verification
+### Deployment Verification:
 
 After assigning the profile, the Windows endpoint was manually synchronized with Microsoft Intune.
 
@@ -78,7 +78,7 @@ This confirmed that the firewall configuration was successfully applied to the e
 
 ## 4. Device Compliance Policy
 
-### Compliance Policy Configuration
+### Compliance Policy Configuration:
 
 Created a Windows device compliance policy in Microsoft Intune.
 
@@ -89,7 +89,7 @@ Created a Windows device compliance policy in Microsoft Intune.
 | Assignment | GRP-Windows-Devices |
 | Target Device | INTUNE-CLIENT01 |
 
-### Configured Compliance Requirements
+### Configured Compliance Requirements:
 
 The following security requirements were configured in the compliance policy.
 
@@ -109,7 +109,7 @@ The following security requirements were configured in the compliance policy.
 
 Other optional settings were left as Not configured.
 
-### Compliance Verification
+### Compliance Verification:
 
 After saving the compliance policy, the Windows endpoint was synchronized with Microsoft Intune.
 
