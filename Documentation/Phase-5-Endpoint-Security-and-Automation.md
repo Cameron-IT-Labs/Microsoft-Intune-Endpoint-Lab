@@ -209,4 +209,15 @@ Verification confirmed:
 
 ## 5. Phase 5 Complete Checklist
 
+- [x] Created Microsoft Defender Antivirus policy in Intune.
+- [x] Assigned Defender policy to GRP Windows Devices.
+- [x] Verified Defender Antivirus protection settings using PowerShell.
+- [x] Created Attack Surface Reduction policy in Intune.
+- [x] Configured four ASR rules in Audit mode.
+- [x] Confirmed successful ASR policy deployment.
+- [x] Created Get-DeviceInventory.ps1.
+- [x] Created Get-InstalledApplications.ps1.
+- [x] Created Get-EndpointSecurityStatus.ps1.
+- [x] Successfully executed all three PowerShell scripts and verified CSV generated.
+
 
