@@ -1,6 +1,6 @@
 # Phase 4 – Application Deployment
 
-## Overview
+## 1. Overview
 
 The objective of Phase 4 was to configure and deploy Windows applications through Microsoft Intune using Win32 application deployment. This phase demonstrates application packaging, silent installation, detection rules, application assignments, and deployment verification.
 
@@ -12,7 +12,7 @@ Three application deployment exercises were completed:
 
 All deployments were tested on the Windows 11 virtual machine `INTUNE-CLIENT01`.
 
-## 1. 7-Zip MSI Deployment
+## 2. 7-Zip MSI Deployment
 
 ### Application Information
 
@@ -55,7 +55,7 @@ Microsoft Intune reported the application as successfully installed on `INTUNE-C
 
 ---
 
-## 2. Google Chrome EXE Deployment
+## 3. Google Chrome EXE Deployment
 
 ### Application Information
 
@@ -105,7 +105,7 @@ Microsoft Intune reported Google Chrome as successfully installed on `INTUNE-CLI
 
 ---
 
-## 3. 7-Zip Deployment Using PSAppDeployToolkit v4
+## 4. 7-Zip Deployment Using PSAppDeployToolkit v4
 
 ### Objective
 
@@ -178,7 +178,7 @@ Local PowerShell verification confirmed the installed 7-Zip application and vers
 
 ---
 
-## 4. Deployment Results
+## 5. Deployment Results
 
 | Application | Deployment Method | Result |
 |---|---|---|
@@ -188,7 +188,7 @@ Local PowerShell verification confirmed the installed 7-Zip application and vers
 
 All three deployment exercises were successfully completed and verified through Microsoft Intune.
 
-## 5. Skills Demonstrated
+## 6. Skills Demonstrated
 
 - Microsoft Intune Win32 application deployment
 - Application packaging using the Win32 Content Prep Tool
@@ -203,7 +203,7 @@ All three deployment exercises were successfully completed and verified through 
 
 
 
-## 6. Phase 4 Completion Checklist
+## 7. Phase 4 Completion Checklist
 
 - [x] Package 7-Zip MSI using the Win32 Content Prep Tool.
 - [x] Create and configure the 7-Zip Win32 application.
@@ -218,7 +218,7 @@ All three deployment exercises were successfully completed and verified through 
 - [x] Package and deploy the PSADT application through Intune.
 - [x] Verify PSADT deployment success.
 
-## 7. Outcome
+## 8. Outcome
 Successfully implemented and tested three application deployment scenarios using Microsoft Intune: a traditional MSI deployment, an EXE deployment, and a PSAppDeployToolkit (PSADT) v4 deployment.
 
 All three applications were successfully deployed to the Windows 11 virtual machine INTUNE-CLIENT01 and verified through Intune deployment reporting and local PowerShell checks.
@@ -226,5 +226,5 @@ All three applications were successfully deployed to the Windows 11 virtual mach
 This phase provided hands-on experience with enterprise application packaging, silent installations, detection methods, deployment assignments, PowerShell-based application management, and troubleshooting installation logs.
 
 
-## 8. Evidence
+## 9. Evidence
 Screenshots documenting application configuration, packaging, detection rules, assignments, deployment status, and local verification will be stored in `Screenshots`.
