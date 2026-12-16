@@ -37,7 +37,7 @@ This lab will be used to practice real-world endpoint administration tasks and d
 
 ## Project Progress
 
-### Phase 1 – Environment Setup
+### Phase 1 – Environment Setup | [View Documentation](Documentation/Phase-1-Environment-Setup.md) |
 
 - [X] Create Microsoft 365 / Intune trial tenant
 - [X] Create dedicated Intune administrator account
@@ -48,28 +48,28 @@ This lab will be used to practice real-world endpoint administration tasks and d
 - [X] Create Windows 11 virtual machine
 - [X] Prepare the environment for Intune enrollment
 
-### Phase 2 – Device Enrollment
+### Phase 2 – Device Enrollment | [View Documentation](Documentation/Phase-2-Device-Enrollment.md) |
 
 - [X] Configure automatic MDM enrollment
 - [X] Join Windows device to Microsoft Entra ID
 - [X] Enroll device into Microsoft Intune
 - [X] Verify device enrollment and management status
 
-### Phase 3 – Configuration and Compliance
+### Phase 3 – Configuration and Compliance | [View Documentation](Documentation/Phase-3-Configuration-and-Compliance.md) |
 
 - [X] Create Windows configuration profiles
 - [X] Configure device compliance policies
 - [X] Test policy deployment
 - [X] Confirm successful detection and compliance
 
-### Phase 4 – Application Deployment
+### Phase 4 – Application Deployment | [View Documentation](Documentation/Phase-4-Application-Deployment.md) |
 
 - [X] Package applications as Win32 apps
 - [X] Deploy applications through Intune
 - [X] Configure detection and requirement rules
 - [X] Test application installation and reporting
 
-### Phase 5 – Endpoint Security and Automation
+### Phase 5 – Endpoint Security and Automation | [View Documentation](Documentation/Phase-5-Endpoint-Security-and-Automation.md) |
 
 - [X] Configure Microsoft Defender Antivirus Policy Settings
 - [X] Deploy Attack Surface Reduction (ASR) rules in Audit mode
