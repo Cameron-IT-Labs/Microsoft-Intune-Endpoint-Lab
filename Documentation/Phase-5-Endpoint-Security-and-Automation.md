@@ -40,6 +40,10 @@ The following Microsoft Defender Antivirus settings were configured:
 - Real-Time Scan Direction: Monitor all files
 - Sample Submission Consent: Send safe samples automatically
 
+These settings were selected to establish a layered endpoint protection baseline. Combining real-time scanning, behavior monitoring, cloud protection, script scanning, and potentially unwanted application protection helps defend against a variety of common endpoint threats.
+
+For this lab, the configuration demonstrates how Microsoft Intune can centrally manage Microsoft Defender Antivirus settings across enrolled Windows devices.
+
 ### PowerShell Verification
 
 Used PowerShell on `INTUNE-CLIENT01` to verify Microsoft Defender Antivirus configuration and protection status.
