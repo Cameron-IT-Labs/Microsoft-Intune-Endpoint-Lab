@@ -18,7 +18,7 @@ Created a Microsoft Defender Antivirus policy in the Microsoft Intune admin cent
 | Setting | Configuration |
 |---|---|
 | Policy Name | `SEC-WIN-Defender-Antivirus` |
-| Platform | Windows 10, Windows 11, and Windows Server |
+| Platform | Windows 11 and Windows Server |
 | Profile | Microsoft Defender Antivirus |
 | Assignment | `GRP-Windows-Devices` |
 
