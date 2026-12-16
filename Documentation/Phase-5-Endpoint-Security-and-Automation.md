@@ -1,13 +1,13 @@
 # Phase 5 – Endpoint Security and Automation
 
-## Overview
+## 1. Overview
 
 Phase 5 focuses on strengthening Windows endpoint security through Microsoft Intune and Microsoft Defender, configuring Attack Surface Reduction (ASR) rules, and developing PowerShell automation scripts to collect endpoint information.
 
 This phase demonstrates practical endpoint security management, policy deployment, PowerShell scripting, and security verification.
 
 
-## Part 1 – Microsoft Defender Antivirus
+## 2. Microsoft Defender Antivirus
 
 ### Policy Configuration
 
@@ -80,7 +80,7 @@ The local PowerShell verification confirmed:
 
 ---
 
-## Part 2 – Attack Surface Reduction (ASR)
+## 3. Attack Surface Reduction (ASR)
 
 ### Policy Configuration
 
@@ -133,7 +133,7 @@ Get-MpPreference | Select-Object `
 
 ---
 
-## Part 3 – PowerShell Automation
+## 4. PowerShell Automation
 
 Developed three PowerShell scripts to automate endpoint inventory collection and security reporting.
 
@@ -145,7 +145,7 @@ All scripts were created and executed on the Windows 11 virtual machine.
 C:\Intune-Lab\PowerShell
 ```
 
-### 1. Get-DeviceInventory.ps1
+### 4a. Get-DeviceInventory.ps1
 
 Collects hardware and operating system information from the local Windows device.
 
@@ -164,7 +164,7 @@ Collects hardware and operating system information from the local Windows device
 
 **Output:** `DeviceInventory.csv`
 
-### 2. Get-InstalledApplications.ps1
+### 4b. Get-InstalledApplications.ps1
 
 Collects installed application information from the Windows registry.
 
@@ -180,7 +180,7 @@ The script checks both 64-bit and 32-bit application uninstall registry location
 
 **Output:** `InstalledApplications.csv`
 
-### 3. Get-EndpointSecurityStatus.ps1
+### 4c. Get-EndpointSecurityStatus.ps1
 
 Collects endpoint security configuration and protection status.
 
@@ -205,5 +205,3 @@ Verification confirmed:
 - Scripts executed without reported errors.
 - CSV reports were generated successfully.
 - Generated reports were reviewed to confirm the expected information was collected.
-
-Generated CSV reports are retained locally and are not included in the public GitHub repository because they may contain device identifiers, installed software
