@@ -71,11 +71,10 @@ This lab will be used to practice real-world endpoint administration tasks and d
 
 ### Phase 5 – Endpoint Security and Automation
 
-- [ ] Configure endpoint security policies
-- [ ] Configure Microsoft Defender settings
-- [ ] Configure BitLocker policies
-- [ ] Develop PowerShell endpoint inventory scripts
-- [ ] Document troubleshooting procedures
+- [X] Configure Microsoft Defender Antivirus Policy Settings
+- [X] Deploy Attack Surface Reduction (ASR) rules in Audit mode
+- [X] Develop PowerShell scripts for device inventory and application reporting
+- [X] Automate endpoint security status collection and CSV reporting
 
 ## Documentation
 
