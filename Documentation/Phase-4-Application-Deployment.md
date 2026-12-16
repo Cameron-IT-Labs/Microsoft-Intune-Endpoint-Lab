@@ -88,7 +88,7 @@ if ($setup) {
     Start-Process $setup.FullName -ArgumentList "--uninstall --system-level --force-uninstall" -Wait
     exit 0
 }
-Write-Host "Chrome installation not found."
+Write-Output "Chrome installation not found."
 
 exit 0
 ```
