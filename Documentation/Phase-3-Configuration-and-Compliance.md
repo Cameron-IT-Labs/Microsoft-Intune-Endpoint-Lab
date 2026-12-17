@@ -229,7 +229,17 @@ The individual compliance setting report confirmed that all configured requireme
 
 This demonstrated successful integration between Microsoft Intune, Microsoft Entra ID, and the Windows 11 endpoint.
 
+## 8. Challenges 
 
+**Issue:** During initial compliance verification, BitLocker reported that the operating system volume was fully encrypted, but its protection status was Off.
+
+**Troubleshooting:**
+1. Executed `Get-BitLockerVolume` to inspect the encryption and protection status.
+2. Identified that the volume was fully encrypted but protection was not enabled.
+3. Used `manage-bde` to investigate the volume's key protector configuration.
+4. Confirmed that no key protectors were present.
+
+**Resolution:** Enabled BitLocker protection and verified that the final protection status reported On. The device subsequently reported Compliant in Microsoft Intune.
 
 ## 8. Phase 3 Completion Checklist
 
