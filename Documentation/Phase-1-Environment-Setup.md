@@ -38,7 +38,7 @@ A standard test user was created to simulate a typical employee using a company-
 - Account type: Standard user
 - Usage location: United States
 - Purpose: Windows device sign-in and Intune enrollment
-- License: Record the actual assigned trial license
+- Microsoft Entra ID P2 and Microsoft Intune plan 1
 
 ## 5. Security Groups
 
