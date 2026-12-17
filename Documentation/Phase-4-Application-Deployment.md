@@ -82,14 +82,20 @@ ChromeSetup.exe /silent /install
 A PowerShell uninstall script was configured to locate the Chrome installer executable and perform a silent system-level uninstall.
 
 ```powershell
-$setup = Get-ChildItem "$env:ProgramFiles\Google\Chrome\Application\*\Installer\setup.exe" -ErrorAction SilentlyContinue | Select-Object -First 1
+$Setup = Get-ChildItem "$env:ProgramFiles\Google\Chrome\Application\*\Installer\setup.exe" -ErrorAction SilentlyContinue | Select-Object -First 1
 
-if ($setup) {
-    Start-Process $setup.FullName -ArgumentList "--uninstall --system-level --force-uninstall" -Wait
-    exit 0
+if ($Setup) {
+    $Process = Start-Process $Setup.FullName -ArgumentList "--uninstall --system-level --force-uninstall" -Wait -PassThru
+
+    if ($Process.ExitCode -eq 0) {
+        exit 0
+    }
+    else {
+        exit $Process.ExitCode
+    }
 }
-Write-Output "Chrome installation not found."
 
+Write-Output "Chrome is not installed."
 exit 0
 ```
 
