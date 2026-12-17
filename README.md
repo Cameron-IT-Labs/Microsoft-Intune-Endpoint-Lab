@@ -6,7 +6,7 @@ This project is a hands-on Microsoft Intune and Windows endpoint management home
 
 The goal is to gain practical experience with Microsoft Intune, Microsoft Entra ID, Windows 11, endpoint security, application deployment, and PowerShell automation.
 
-This lab will be used to practice real-world endpoint administration tasks and document the configuration, implementation process, and troubleshooting steps.
+This lab demonstrates practical endpoint administration tasks.
 
 ## Lab Environment
 
