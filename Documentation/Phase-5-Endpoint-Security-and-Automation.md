@@ -146,7 +146,7 @@ All scripts were created and executed on the Windows 11 virtual machine.
 **Script Directory**
 
 ```text
-C:\Intune-Lab\PowerShell
+C:\Intune-Lab\PowerShell Scripts
 ```
 
 ### 4a. Get-DeviceInventory.ps1
