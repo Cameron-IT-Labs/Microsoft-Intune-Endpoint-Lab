@@ -116,4 +116,4 @@ The next phase will focus on joining the Windows client to Microsoft Entra ID an
 
 ## 11. Evidence
 
-Screenshots documenting the tenant, accounts, security groups, licensing, and Windows virtual machine configuration will be stored in the `Screenshots` directory.
+Screenshots documenting the tenant, accounts, security groups, licensing, and Windows virtual machine configuration are stored in the `Screenshots/Phase-1` directory.
