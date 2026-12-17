@@ -240,7 +240,7 @@ During initial compliance verification, BitLocker reported that the operating sy
 
 Enabled BitLocker protection and verified that the final protection status reported On. The device subsequently reported Compliant in Microsoft Intune.
 
-## 8. Phase 3 Completion Checklist
+## 9. Phase 3 Completion Checklist
 
 - [x] Create GRP-Windows-Devices security group.
 - [x] Add INTUNE-CLIENT01 to the device group.
@@ -258,7 +258,7 @@ Enabled BitLocker protection and verified that the final protection status repor
 - [x] Confirm overall device compliance.
 - [x] Confirm individual compliance setting results.
 
-## 9. Outcome
+## 10. Outcome
 
 Successfully implemented and verified Windows endpoint security configuration and compliance using Microsoft Intune.
 
@@ -270,6 +270,6 @@ The endpoint successfully achieved an overall **Compliant** status, with all con
 
 This phase provided hands-on experience with Microsoft Intune configuration profiles, endpoint security, BitLocker, PowerShell verification, and device compliance management.
 
-## 10. Evidence
+## 11. Evidence
 
 Screenshots documenting the Windows Defender Firewall configuration, Intune compliance policy settings, BitLocker protection status, PowerShell security verification, and overall device compliance results are stored in the `Screenshots/Phase-3` directory.
