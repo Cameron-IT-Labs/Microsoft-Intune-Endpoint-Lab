@@ -234,4 +234,4 @@ This phase demonstrates practical experience with Microsoft Intune endpoint secu
 
 ## 7. Evidence
 
-Screenshots documenting endpoint security policy configurations, deployment status, PowerShell verification, automation script execution, and generated CSV reports are stored in the `Screenshots/Phase-5` directory. The three PowerShell automation scripts are stored in the `PowerShell` directory.
+Screenshots documenting endpoint security policy configurations, deployment status, and PowerShell script execution are stored in the `Screenshots/Phase-5` directory. The three PowerShell automation scripts are stored in the `PowerShell` directory.
