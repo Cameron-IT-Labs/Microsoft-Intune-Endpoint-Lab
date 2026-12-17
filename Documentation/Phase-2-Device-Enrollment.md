@@ -80,4 +80,4 @@ The endpoint is now available for centralized management and future configuratio
 
 ## 9. Evidence
 
-Screenshots documenting the Intune enrollment setup, device join status using PowerShell, and device management status in Intune will be stored in the `Screenshots` directory.
+Screenshots documenting the Intune enrollment setup, device join status using PowerShell, and device management status in Intune are stored in the `Screenshots/Phase-2` directory.
